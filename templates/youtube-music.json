@@ -1,0 +1,25 @@
+{
+  "id": "youtube-music",
+  "name": "YouTube Music",
+  "url": "https://music.youtube.com",
+  "iconUrl": "https://music.youtube.com/favicon.ico",
+  "window": {
+    "title": "YouTube Music",
+    "width": 1100,
+    "height": 700,
+    "minWidth": 700,
+    "minHeight": 500,
+    "resizable": true,
+    "fullscreen": false,
+    "decorations": true,
+    "alwaysOnTop": false,
+    "transparent": false
+  },
+  "auth": {
+    "provider": "google",
+    "clientId": null,
+    "scopes": ["openid", "email", "profile"],
+    "redirectScheme": "web2app"
+  },
+  "userAgent": null
+}

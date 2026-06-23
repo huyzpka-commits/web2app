@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web2App – Launcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <h1>🌐 Web2App</h1>
+      <p class="tagline">Turn any website into a desktop app</p>
+    </header>
+
+    <!-- Quick URL launcher -->
+    <section class="launcher-card">
+      <h2>Open a URL</h2>
+      <div class="url-row">
+        <input id="urlInput" type="url" placeholder="https://example.com" autocomplete="off" />
+        <button id="btnOpen">Open ↗</button>
+      </div>
+      <div class="options-row">
+        <label><input type="checkbox" id="chkAlwaysOnTop" /> Always on top</label>
+        <label><input type="checkbox" id="chkFullscreen" /> Fullscreen</label>
+        <label><input type="checkbox" id="chkDecorations" checked /> Window chrome</label>
+      </div>
+      <button id="btnFetchIcon" class="secondary">🔍 Fetch favicon</button>
+      <div id="faviconPreview" class="favicon-preview" hidden>
+        <img id="faviconImg" src="" alt="favicon" />
+        <span id="faviconStatus"></span>
+      </div>
+    </section>
+
+    <!-- Built-in templates -->
+    <section class="templates">
+      <h2>Templates</h2>
+      <div id="templateGrid" class="template-grid"></div>
+    </section>
+
+    <!-- Open windows -->
+    <section class="windows-list">
+      <h2>Open Windows</h2>
+      <div id="windowsList" class="windows-list-inner">
+        <p class="empty">No windows open yet.</p>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

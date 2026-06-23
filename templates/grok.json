@@ -1,0 +1,25 @@
+{
+  "id": "grok",
+  "name": "Grok (xAI)",
+  "url": "https://grok.com",
+  "iconUrl": "https://grok.com/favicon.ico",
+  "window": {
+    "title": "Grok",
+    "width": 1200,
+    "height": 820,
+    "minWidth": 800,
+    "minHeight": 600,
+    "resizable": true,
+    "fullscreen": false,
+    "decorations": true,
+    "alwaysOnTop": false,
+    "transparent": false
+  },
+  "auth": {
+    "provider": "none",
+    "clientId": null,
+    "scopes": [],
+    "redirectScheme": "web2app"
+  },
+  "userAgent": null
+}
